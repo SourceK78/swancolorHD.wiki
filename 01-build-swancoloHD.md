@@ -92,7 +92,10 @@ The USB cable for power supply is equipped with a switch to turn the power ON/OF
 In addition, a tact switch is soldered to the power switch terminal of the Wonder Swan Color shown in step 7, so that the Wonder Swan Color can be turned on and off after power is supplied.  
 As a result, even in a wireless controller environment, you can safely replace software without calling up the WonderSwan Color option screen (by pressing the START button while turning on the power) or turning on/off the power supply USB cable.    
 
-![image](https://github.com/user-attachments/assets/dfb1e5c7-c449-4c28-8296-a9debcc39124)
+![image](https://github.com/user-attachments/assets/dfb1e5c7-c449-4c28-8296-a9debcc39124)  
+
+Used tact switch 6X6X7.3mm
+https://ja.aliexpress.com/item/1005004754383183.html
 
 ## 10. Others
 
