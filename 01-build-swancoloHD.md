@@ -94,7 +94,7 @@ As a result, even in a wireless controller environment, you can safely replace s
 
 ![image](https://github.com/user-attachments/assets/dfb1e5c7-c449-4c28-8296-a9debcc39124)  
 
-Used tact switch 6X6X7.3mm
+Used tact switch 6X6X7.3mm  
 https://ja.aliexpress.com/item/1005004754383183.html
 
 ## 10. Others
