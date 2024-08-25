@@ -4,6 +4,8 @@
   
 Access the URL below and select "Download ZIP" from the "Code" button on the top right.  
 [https://github.com/zwenergy/swancolorHD](https://github.com/zwenergy/swancolorHD)  
+or  
+[https://github.com/SourceK78/swancolorHD](https://github.com/SourceK78/swancolorHD)
 Once the download is complete, unzip it to any location.  
   
 ![image](https://github.com/user-attachments/assets/6b2b3be4-1105-4c5f-b061-5a85ba16a49a)
