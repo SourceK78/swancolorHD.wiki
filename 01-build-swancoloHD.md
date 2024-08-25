@@ -68,7 +68,7 @@ If you connect a SNES controller, you can also check portrait and landscape swit
 
 This is the most difficult point.  
 Access [this page](https://github.com/SourceK78/swancolorHD) and do your best to wire according to the contents described in the "PCB Wiring Diagram" section.  
- (Please refer to swancolor_main_pcb_wiring.png in the author's Google Drive if necessary.)  
+ (You can also solder to the test points shown in [this image](https://github.com/SourceK78/swancolorHD/blob/main/assets/wiring2.png).)  
 The pattern on the WonderSwanColor may peel off easily, so use thin and soft lead wires for areas other than the battery part, and secure the soldered lead wires with tape to avoid unnecessary parts from the solder joints.  
 It is best to avoid applying excessive force.  
 I put a universal board and an L-shaped header pin + socket in between so that it can be separated from swancolorHD.  
