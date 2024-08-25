@@ -25,15 +25,15 @@ To put it simply, open controller.ino from Arduino IDE's File → Open, select t
   
 ![image](https://github.com/user-attachments/assets/329e605d-139c-4361-a5a1-1d4d6333143d)
 
-## 3. Incorporate Tang Nano 9k and Arduino nano into swancolorHD pcb.
+## 3. Mount Tang Nano 9k and Arduino nano into swancolorHD pcb.
 
 It is recommended to solder the header socket to swancolorHD pcb so that it can be removed later.
 
 ![image](https://github.com/user-attachments/assets/6755726e-a916-4dbc-b733-75bed65e742d)
 
-## 4. Incorporates SNES controller connector
+## 4. Mount SNES controller connector
   
-Incorporate the SNES controller connector into the swancolorHD pcb.  
+Mount the SNES controller connector into the swancolorHD pcb.  
 If you already have a case, attach the pcb to the case, place the connector according to the case, and lightly solder one pin of the connector.  
 After that, it is safe to remove the pcb from the case and do the remaining soldering.
 
