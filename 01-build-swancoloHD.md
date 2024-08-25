@@ -58,7 +58,7 @@ If it does not appear, bridge the area shown in [this post](https://twitter.com/
 (You may also try shorting it with a flathead screwdriver before soldering.)  
 If it still doesn't appear, go back to step 5 and try writing another bitstream file to see if it can be displayed.  
   
-WonderSwanColor will be powered on by shorting either the upper or lower left or right pair from the four patterns on the power switch.  
+WonderSwanColor lights up by shorting the top or bottom left and right pair of the four patterns on the power switch.  
 Shorting it again will turn it off.  
 ![image](https://github.com/user-attachments/assets/e10925d9-5acb-4af0-a7f3-37db32a33e7a)
 
