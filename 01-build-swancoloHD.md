@@ -10,7 +10,7 @@ Once the download is complete, unzip it to any location.
   
 ![image](https://github.com/user-attachments/assets/6b2b3be4-1105-4c5f-b061-5a85ba16a49a)
 
-## 2. Upload a controller control sketch to Arduino nano.
+## 2. Upload a controller sketch to Arduino nano.
   
 Connect arduino nano to your PC and use Arduino IDE to upload controller.ino in the folder "swancolorHD-main\controller" that you unzipped in step 1.  
 Please search on Google to find out how to download and write Arduino IDE.  
