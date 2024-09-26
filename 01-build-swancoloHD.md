@@ -1,5 +1,7 @@
 # How to build a swancolorHD.
   
+Prerequisite : Surface mounting of the swancolorHD pcb has been completed.
+    
 ## 1. Download swancolorHD data from github.
   
 Access the URL below and select "Download ZIP" from the "Code" button on the top right.  
