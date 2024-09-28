@@ -29,7 +29,8 @@ To put it simply, open controller.ino from Arduino IDE's File → Open, select t
 
 ## 3. Mount Tang Nano 9k and Arduino nano into swancolorHD pcb.
 
-It is recommended to solder the header socket to swancolorHD pcb so that it can be removed later.
+It is recommended to solder the header socket to swancolorHD pcb so that it can be removed later.  
+Also, if you use the case I designed, you will need to mout a socket.  
 
 ![image](https://github.com/user-attachments/assets/6755726e-a916-4dbc-b733-75bed65e742d)
 
